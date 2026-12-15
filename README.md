@@ -1,12 +1,19 @@
 ![InnovFix AI Video Factory — Five languages. Three formats. One batch editor.](factory.png)
 
 <p align="center">
+  <a href="https://tharuninnovfix.github.io/InnovFix-AI-Video-Factory/"><strong>Open dashboard ↗</strong></a> &nbsp; · &nbsp;
   <a href="#see-the-edit">Watch the demo</a> &nbsp; · &nbsp;
   <a href="#pilot-results">Pilot results</a> &nbsp; · &nbsp;
   <a href="RUNBOOK.md">Run the editor</a> &nbsp; · &nbsp;
   <a href="WORKFLOW.md">Production guide</a> &nbsp; · &nbsp;
   <a href="planner.html">Batch planner</a>
 </p>
+
+[**View the YAPPR production dashboard**](https://tharuninnovfix.github.io/InnovFix-AI-Video-Factory/) · 15 December 2026
+
+**50 videos · 150 exports · 10 videos per language**
+
+Browse the report, export the records as CSV, or play the five pilot examples in portrait, square and landscape with dialogue and captions. This read-only snapshot updates when a new report is published. Private Drive links stay off the public site.
 
 Turn a portrait clip and timed dialogue into **three ready-to-review videos**. The YAPPR editor trims the footage, adds captions in the speaker’s language using Roman letters, balances the audio and exports portrait, square and landscape versions.
 
@@ -30,7 +37,7 @@ Each row shows a close-up from the same scene. The [caption templates](captions.
 
 ![The pilot delivered 34 unique videos and 102 files across multiple batches. Telugu 7 videos, Tamil 7, Kannada 8, Malayalam 4 and Hindi 8.](pilot.png)
 
-**34 unique videos** were delivered across several batches. Each produced three files. The separate goal of **100 new videos per day** would require 20 per language and 300 verified exports in 24 hours. That throughput has yet to be tested.
+The first two batches delivered **34 unique videos**. On 15 December another 16 brought the total to **50**. Each produced three files. The separate goal of **100 new videos per day** would require 20 per language and 300 verified exports in 24 hours. That throughput has yet to be tested.
 
 ## How the workflow fits together
 

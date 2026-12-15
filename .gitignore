@@ -17,3 +17,11 @@
 !/captions.png
 !/formats.gif
 !/planner.html
+
+# Public dashboard and reviewed pilot previews
+!/docs/
+!/docs/index.html
+!/docs/.nojekyll
+!/docs/??-9x16.mp4
+!/docs/??-1x1.mp4
+!/docs/??-16x9.mp4
