@@ -1,55 +1,97 @@
-# InnovFix AI Video Factory
+![InnovFix AI Video Factory — Five languages. Three formats. One batch editor.](factory.png)
 
-A local YAPPR batch editor for Telugu, Tamil, Kannada, Malayalam and Hindi. Start with a portrait video with speech and a list of timed phrases. The editor trims selected footage, burns in Roman-letter captions, adds the “AI Generated” watermark and produces three MP4s per clip.
+<p align="center">
+  <a href="#see-the-edit">Watch the demo</a> &nbsp; · &nbsp;
+  <a href="#pilot-results">Pilot results</a> &nbsp; · &nbsp;
+  <a href="RUNBOOK.md">Run the editor</a> &nbsp; · &nbsp;
+  <a href="WORKFLOW.md">Production guide</a> &nbsp; · &nbsp;
+  <a href="planner.html">Batch planner</a>
+</p>
 
-**Status — paused prototype.** This repository contains the working export stage and examples from the creative workflow. It does not run a scheduler, spend generation credits, call a model or upload files. The daily target of 100 unique videos has not been verified. See [the workflow](WORKFLOW.md) for the handoffs and remaining work.
+Turn a portrait clip and timed dialogue into **three ready-to-review videos**. The YAPPR editor trims the footage, adds captions in the speaker’s language using Roman letters, balances the audio and exports portrait, square and landscape versions.
 
-## Review without private files
+**Project status** · The local editor works on demand. The pilot is paused. Unattended generation and delivery are still in development.
 
-Use Node.js 20 or newer. The JavaScript uses only built-in modules. Run these commands in this directory.
+## See the edit
+
+![Animated Tamil demo showing an unedited balloon scene beside portrait, square and landscape exports with timed captions and an AI Generated label.](formats.gif)
+
+The left frame is the source. The three exports show the same moment after editing. Watch the highlighted words move, then look for the closing invitation. The square and landscape versions keep the full portrait in view against a blurred background.
+
+*This silent four-second demonstration uses original artwork and real editor output. It illustrates framing and captions. It does not test pronunciation or lip sync.*
+
+### Five caption styles
+
+![Rendered samples. Telugu highlights one word, Tamil tracks words in pink, Kannada uses a dark panel, Malayalam uses a light panel and Hindi uses italic type with an underline.](captions.png)
+
+Each row shows a close-up from the same scene. The [caption templates](captions.js) use phrase timings from the [sample batch](example.json). Moving highlights estimate individual word timing from word length. Telugu lets the editor select which word to emphasize.
+
+## Pilot results
+
+![The pilot delivered 34 unique videos and 102 files across multiple batches. Telugu 7 videos, Tamil 7, Kannada 8, Malayalam 4 and Hindi 8.](pilot.png)
+
+**34 unique videos** were delivered across several batches. Each produced three files. The separate goal of **100 new videos per day** would require 20 per language and 300 verified exports in 24 hours. That throughput has yet to be tested.
+
+## How the workflow fits together
+
+![Write the script and hook, generate the image and video, review speech and timing, then automate editing, captions, audio and three checked exports.](workflow.png)
+
+| Stage | What happens | Where to look |
+| --- | --- | --- |
+| Script and visuals | The creative team prepares dialogue and generates the first frame and video in Higgsfield. | [Five prompt pairs](generation-examples.json) |
+| Speech review | An optional check flags long pauses, possible repeats and cutoffs in an existing transcript. A reviewer checks delivery and lip sync. | [Speech checker](speech_check.py) |
+| Local editing | Node.js and FFmpeg apply cuts, timed captions, optional audio ducking and the “AI Generated” label. | [Editor](edit.js) |
+| Export checks | The editor checks dimensions, duration, audio and decoding. It retries a failed job once and records remaining failures in `report.json`. | [Delivery settings](delivery.json) |
+
+## Try it locally
+
+With Node.js 20 or later, run these commands from the repository folder. They use the sample data and need no account, API key or media.
 
 ```sh
 node edit.js check example.json
 node test.js
 ```
 
-The first command checks the five sample jobs, including caption text, sequence numbers and timings. The second tests timing remapping and duplicate detection. Neither command needs media, tokens or internet access.
+For a full export test, install FFmpeg and FFprobe as described in the [runbook](RUNBOOK.md), then run `node test.js --render`. It produces and checks **15 temporary files** using five templates and three formats, then cleans up.
 
-To exercise the renderer, install FFmpeg and FFprobe on your PATH. Use a build with libx264, AAC, libass subtitles, drawtext, gblur, loudnorm and sidechaincompress. Alternatively set FFMPEG and FFPROBE to absolute executable paths. Set WATERMARK_FONT to a local TrueType font if Arial Bold on macOS or DejaVu Sans Bold on Linux is unavailable. Subtitle appearance depends on the installed fonts.
+<details>
+<summary><strong>See the output folder structure</strong></summary>
 
-```sh
-node test.js --render
+```text
+output/2026-12-11/
+├── Tamil/
+│   ├── 9x16/YP-11-12-TA-S1_9x16.mp4
+│   ├── 1x1/YP-11-12-TA-S1_1x1.mp4
+│   └── 16x9/YP-11-12-TA-S1_16x9.mp4
+├── Telugu/
+├── Kannada/
+├── Malayalam/
+├── Hindi/
+└── report.json
 ```
 
-This test makes temporary gray clips and silent audio, checks 15 exports across all five templates, tests overwrite protection, then removes its own test files. It does not assess real speech, visual appeal or music levels.
+The date, language and sequence number identify a video across formats. Portrait is 1080 × 1920, square is 1080 × 1080 and landscape is 1920 × 1080.
 
-## Edit a batch
+</details>
 
-1. Copy `example.json` to `batch.json`. Set the production date, remove unwanted rows and replace the sample timings with those for your footage.
-2. Put the source videos in `inputs/` alongside the batch file. Each job needs a local 9:16 MP4 with a spoken audio stream. Reference files relative to the batch file. Use a fresh output destination.
-3. Validate, then render.
+## Plan a batch
 
-```sh
-node edit.js check batch.json
-node edit.js render batch.json output
-```
+[Open the offline planner file](planner.html) and select **Download raw file**, then open the saved HTML in a browser. Adjust the daily volume, credit rates and retry counts to estimate cost. Enter a rupee rate to see the INR equivalent. The calculator runs entirely on your device.
 
-| Field | Meaning |
-| --- | --- |
-| date | Calendar date in YYYY-MM-DD form. Used for the folder and filenames. |
-| code, sequence | TE, TA, KN, ML or HI and a positive integer. Together they must be unique per batch. |
-| source | Path to the local portrait video. |
-| moments | Each entry gives start seconds, end seconds and Romanized text on the source timeline. Telugu accepts an optional fourth value, the zero-based index of the emphasized word. |
-| keep_frames | Optional ordered pairs of start and exclusive end frame at constant 24 fps. Omit for an already trimmed clip. The editor adjusts subtitle times after cuts. |
-| cta | Short closing invitation for TA, KN, ML and HI. The Telugu template uses the spoken caption directly. |
-| music | Optional path to an approved local audio file. The editor lowers the track under speech. With no track it keeps the source audio alone. No soundtrack is included. |
+| Example at pilot rates | Images | Videos | Total credits | Exports |
+| --- | ---: | ---: | ---: | ---: |
+| One video per language | 5 | 5 | 182.5 | 15 |
+| Twenty videos per language | 100 | 100 | 3,650 | 300 |
 
-The sample Telugu timings refer to a previously trimmed clip. The other four samples use source frame ranges. These are examples of one translated concept, not five independent ad ideas.
+These examples use December 2026 pilot rates of 4 credits per 4K image and 32.5 per 10-second video. They assume one successful attempt each. Local reframing reuses the clip. Current pricing, retries, hardware, hosting, storage and taxes can change the total.
 
-## Verify delivery
+## Roadmap to unattended production
 
-For each date the editor writes language folders containing `9x16` (1080×1920), `1x1` (1080×1080) and `16x9` (1920×1080). The last two keep the full portrait centered against a blurred background. An example path is `output/2026-12-11/Tamil/1x1/YP-11-12-TA-S1_1x1.mp4`. The suffix `_music` is added when a separate track is provided.
+- [x] Deliver five language templates and three export formats.
+- [x] Validate local output, retry failed edits once and report held jobs.
+- [ ] Verify unattended generation access and enforce daily credit limits.
+- [ ] Save provider job IDs and recover interrupted jobs without duplicate charges.
+- [ ] Connect speech review, delivery verification and failure alerts.
+- [ ] Run a 24-hour trial and measure accepted videos, cost and failures by language.
 
-The editor checks dimensions, duration, audio presence and decoding. Each job gets one retry. Read the date folder's `report.json` for completed files, hashes and held jobs. Held jobs produce a nonzero exit code. Inspect failures and retry only those jobs under a new output root. A date directory that already exists is never reused.
-
-For the optional offline dialogue check, see [WORKFLOW.md](WORKFLOW.md). Keep private inputs and reports local. The Git allowlist includes only the reviewed package files. Update it deliberately when adding new source files.
+[Read the production handoff](WORKFLOW.md) · [Set up a real batch](RUNBOOK.md)
