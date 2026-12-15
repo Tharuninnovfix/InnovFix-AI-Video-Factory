@@ -1,0 +1,97 @@
+[
+  {
+    "code": "TE",
+    "image": {
+      "model": "nano_banana_pro",
+      "resolution": "4k",
+      "aspect_ratio": "9:16",
+      "count": 1,
+      "prompt": "Ultra-realistic vertical lifestyle fashion photograph of one fictional clearly adult South Indian woman aged 23, original face. Full head to just below knees framing, eye-level lens. She wears a stylish fitted emerald-green asymmetric one-shoulder mini dress, mid-thigh hem, tasteful open neckline, opaque fabric and secure coverage. Naturally full bust and rounded hips and thighs with a defined slim waist, balanced realistic human anatomy. Radiant warm medium-fair complexion with fine real skin texture, fresh light makeup, expressive warm eyes, long black hair in soft loose waves. Direct gaze into camera and an easy playful smile. One hand lightly resting on a small table, relaxed upright stance. Bright lived-in apartment breakfast nook, soft window daylight, warm cream walls, small green plant, natural shadows and fabric folds. Looks like a candid high-quality phone photograph, no beauty-filter plastic skin, no painting, no text, no logo, no captions."
+    },
+    "video": {
+      "model": "gemini_omni_flash_1_2",
+      "mode": "image-to-video",
+      "aspect_ratio": "9:16",
+      "duration": 10,
+      "resolution": "1080p",
+      "count": 1,
+      "prompt": "One continuous 10-second realistic vertical phone-camera lifestyle advertisement. Use the supplied image as the first frame and preserve this adult woman's face, clothing, body proportions, light and room. Steady eye-level camera. She talks directly to a friend through the lens, naturally warm and playful. Start the first word promptly. On the opening question give a small conversational eyebrow lift and a gentle open-palm gesture; then relax her hand, keep easy eye contact and finish with a spontaneous friendly smile. Real-time movement, ordinary natural blinks, relaxed shoulders. Speak the following exact Telugu dialogue ONCE:\n\"చాట్‌లో హాయ్ చెప్పి మాయమైపోతావా? ఈసారి యాపర్‌లో వీడియో కాల్ చెయ్. కాసేపు సరదాగా మాట్లాడుకుందాం. ఏమంటావ్?\"\nNative colloquial Hyderabad Telugu, fluid connected everyday speech with natural conversational intonation. Say యాపర్ clearly as Yapper, two syllables. Keep the conversation lively but intelligible, with only brief normal breaths, no dramatic pauses, no repeating words and no extra speech. Finish the entire dialogue comfortably by 9.4 seconds, then hold a brief silent smile. Precise natural lip sync, stable anatomy, continuous believable facial and body motion. Clean close-recorded female voice, faint room ambience only. No music, captions, subtitles, written words, logo, cuts or transitions. No slow motion, robotic cadence or frozen poses."
+    }
+  },
+  {
+    "code": "TA",
+    "image": {
+      "model": "nano_banana_pro",
+      "resolution": "4k",
+      "aspect_ratio": "9:16",
+      "count": 1,
+      "prompt": "Ultra-realistic vertical 9:16 lifestyle fashion photograph. One fictional clearly adult Indian woman with a distinct original face, no reference images. Full head to just below knees framing, eye-level lens. Natural curvy hourglass proportions with a full bust and rounded thighs balanced by a defined waist, believable anatomy. Radiant warm medium-fair skin with fine natural texture, fresh light makeup, expressive eyes, direct eye contact and a relaxed playful smile. Fully clothed in opaque securely fitted fashion garments. Real everyday indoor lighting, candid high-quality phone photo, believable fabric folds. No text, no logos, no collage, no painted or plastic skin. She is 22 years old, with long loose black waves and a side part. Outfit: a fitted short peach-coral halter mini dress with a softly gathered neckline, defined waist and mid-thigh hem, bare arms, secure coverage. Standing beside a small bright apartment bookshelf with one hand gently touching a book spine; soft daylight and a teal chair in the background."
+    },
+    "video": {
+      "model": "gemini_omni_flash_1_2",
+      "mode": "image-to-video",
+      "aspect_ratio": "9:16",
+      "duration": 10,
+      "resolution": "1080p",
+      "count": 1,
+      "prompt": "One continuous realistic 10-second vertical lifestyle advertisement. Start from the supplied photograph and preserve this clearly adult woman's identity, face, outfit, lighting and setting. She addresses a friend through the camera with friendly playful warmth, subtle eyebrow lift on the opening question, one small conversational open-palm gesture then relaxed hands, direct eye contact, natural blinks and spontaneous gentle smile. Natural real-time body motion and steady eye-level camera. Start speaking promptly. Say exactly the following dialogue ONCE, in order, with no extra words or repeated words:\n\"சாட்டுல ஹாய் சொல்லிட்டு காணாம போயிடுறீங்களா? இந்த முறை யாப்பர்ல வீடியோ கால் பண்ணுங்க. கொஞ்ச நேரம் ஜாலியா பேசலாம். என்ன சொல்றீங்க?\"\nFluent casual native Tamil as spoken in Chennai, connected everyday conversation. Keep speech fluid, lively, connected and clearly intelligible, with only brief normal breaths. No artificial gaps, hesitant pauses or theatrical slow delivery. Pronounce the brand Yappr as Yapper (yap-er), clearly. Finish all words comfortably by 9.5 seconds and end on a short silent smile. Lip movements must track the spoken words precisely. Clean female voice, faint room ambience only. No music, subtitles, captions, visible words, logos, transitions or cuts. No slow motion, frozen poses, jerky movement or distorted anatomy."
+    }
+  },
+  {
+    "code": "KN",
+    "image": {
+      "model": "nano_banana_pro",
+      "resolution": "4k",
+      "aspect_ratio": "9:16",
+      "count": 1,
+      "prompt": "Ultra-realistic vertical 9:16 lifestyle fashion photograph. One fictional clearly adult Indian woman with a distinct original face, no reference images. Full head to just below knees framing, eye-level lens. Natural curvy hourglass proportions with a full bust and rounded thighs balanced by a defined waist, believable anatomy. Radiant warm medium-fair skin with fine natural texture, fresh light makeup, expressive eyes, direct eye contact and a relaxed playful smile. Fully clothed in opaque securely fitted fashion garments. Real everyday indoor lighting, candid high-quality phone photo, believable fabric folds. No text, no logos, no collage, no painted or plastic skin. She is 23 years old, with black hair in a soft high ponytail. Outfit: a fitted cobalt-blue sleeveless square-neck mini dress, tailored waist and short mid-thigh skirt, secure coverage. Relaxed standing pose beside a sunny kitchen island, one hand resting on the counter; a bowl of oranges and warm cream cupboards in the background."
+    },
+    "video": {
+      "model": "gemini_omni_flash_1_2",
+      "mode": "image-to-video",
+      "aspect_ratio": "9:16",
+      "duration": 10,
+      "resolution": "1080p",
+      "count": 1,
+      "prompt": "One continuous realistic 10-second vertical lifestyle advertisement. Start from the supplied photograph and preserve this clearly adult woman's identity, face, outfit, lighting and setting. She addresses a friend through the camera with friendly playful warmth, subtle eyebrow lift on the opening question, one small conversational open-palm gesture then relaxed hands, direct eye contact, natural blinks and spontaneous gentle smile. Natural real-time body motion and steady eye-level camera. Start speaking promptly. Say exactly the following dialogue ONCE, in order, with no extra words or repeated words:\n\"ಚಾಟ್‌ನಲ್ಲಿ ಹಾಯ್ ಹೇಳಿ ಮಾಯ ಆಗ್ತೀರಾ? ಈ ಸಲ ಯಾಪರ್‌ನಲ್ಲಿ ವಿಡಿಯೋ ಕಾಲ್ ಮಾಡಿ. ಸ್ವಲ್ಪ ಹೊತ್ತು ಆರಾಮಾಗಿ ಮಾತಾಡೋಣ. ಏನಂತೀರಾ?\"\nFluent natural native Kannada as spoken in Bengaluru, connected everyday conversation. Keep speech fluid, lively, connected and clearly intelligible, with only brief normal breaths. No artificial gaps, hesitant pauses or theatrical slow delivery. Pronounce the brand Yappr as Yapper (yap-er), clearly. Finish all words comfortably by 9.5 seconds and end on a short silent smile. Lip movements must track the spoken words precisely. Clean female voice, faint room ambience only. No music, subtitles, captions, visible words, logos, transitions or cuts. No slow motion, frozen poses, jerky movement or distorted anatomy."
+    }
+  },
+  {
+    "code": "ML",
+    "image": {
+      "model": "nano_banana_pro",
+      "resolution": "4k",
+      "aspect_ratio": "9:16",
+      "count": 1,
+      "prompt": "Ultra-realistic vertical 9:16 lifestyle fashion photograph. One fictional clearly adult Indian woman with a distinct original face, no reference images. Full head to just below knees framing, eye-level lens. Natural curvy hourglass proportions with a full bust and rounded thighs balanced by a defined waist, believable anatomy. Radiant warm medium-fair skin with fine natural texture, fresh light makeup, expressive eyes, direct eye contact and a relaxed playful smile. Fully clothed in opaque securely fitted fashion garments. Real everyday indoor lighting, candid high-quality phone photo, believable fabric folds. No text, no logos, no collage, no painted or plastic skin. She is 21 years old, with shoulder-length naturally wavy black hair. Outfit: a fitted lilac off-shoulder mini dress with short sleeves, elegant neckline, defined waist and mid-thigh hem, opaque and securely fitted. Standing by an open home veranda doorway with one hand lightly touching the door frame, lush green plants outside and soft flattering daylight."
+    },
+    "video": {
+      "model": "gemini_omni_flash_1_2",
+      "mode": "image-to-video",
+      "aspect_ratio": "9:16",
+      "duration": 10,
+      "resolution": "1080p",
+      "count": 1,
+      "prompt": "One continuous realistic 10-second vertical lifestyle advertisement. Start from the supplied photograph and preserve this clearly adult woman's identity, face, outfit, lighting and setting. She addresses a friend through the camera with friendly playful warmth, subtle eyebrow lift on the opening question, one small conversational open-palm gesture then relaxed hands, direct eye contact, natural blinks and spontaneous gentle smile. Natural real-time body motion and steady eye-level camera. Start speaking promptly. Say exactly the following dialogue ONCE, in order, with no extra words or repeated words:\n\"ചാറ്റിൽ ഹായ് പറഞ്ഞിട്ട് മുങ്ങുവാണോ? ഇത്തവണ യാപ്പറിൽ വീഡിയോ കോൾ ചെയ്യൂ. കുറച്ചു നേരം തമാശ പറഞ്ഞിരിക്കാം. എന്താ, വിളിക്കില്ലേ?\"\nFluent natural native Malayalam as spoken in Kerala, connected everyday conversation. Keep speech fluid, lively, connected and clearly intelligible, with only brief normal breaths. No artificial gaps, hesitant pauses or theatrical slow delivery. Pronounce the brand Yappr as Yapper (yap-er), clearly. Finish all words comfortably by 9.5 seconds and end on a short silent smile. Lip movements must track the spoken words precisely. Clean female voice, faint room ambience only. No music, subtitles, captions, visible words, logos, transitions or cuts. No slow motion, frozen poses, jerky movement or distorted anatomy."
+    }
+  },
+  {
+    "code": "HI",
+    "image": {
+      "model": "nano_banana_pro",
+      "resolution": "4k",
+      "aspect_ratio": "9:16",
+      "count": 1,
+      "prompt": "Ultra-realistic vertical 9:16 lifestyle fashion photograph. One fictional clearly adult Indian woman with a distinct original face, no reference images. Full head to just below knees framing, eye-level lens. Natural curvy hourglass proportions with a full bust and rounded thighs balanced by a defined waist, believable anatomy. Radiant warm medium-fair skin with fine natural texture, fresh light makeup, expressive eyes, direct eye contact and a relaxed playful smile. Fully clothed in opaque securely fitted fashion garments. Real everyday indoor lighting, candid high-quality phone photo, believable fabric folds. No text, no logos, no collage, no painted or plastic skin. She is 25 years old, with long softly curled black hair. Outfit: a glamorous raspberry-pink sari and fitted opaque sleeveless sweetheart-neck blouse. Pallu gathered into a narrow softly twisted band at one shoulder, with scrunched folds and a narrow diagonal drape leaving the fitted blouse design and natural waist visible, secure bust coverage. Small gold earrings. Relaxed standing pose beside a living room window, one hand on a console table, warm daylight."
+    },
+    "video": {
+      "model": "gemini_omni_flash_1_2",
+      "mode": "image-to-video",
+      "aspect_ratio": "9:16",
+      "duration": 10,
+      "resolution": "1080p",
+      "count": 1,
+      "prompt": "One continuous realistic 10-second vertical lifestyle advertisement. Start from the supplied photograph and preserve this clearly adult woman's identity, face, outfit, lighting and setting. She addresses a friend through the camera with friendly playful warmth, subtle eyebrow lift on the opening question, one small conversational open-palm gesture then relaxed hands, direct eye contact, natural blinks and spontaneous gentle smile. Natural real-time body motion and steady eye-level camera. Start speaking promptly. Say exactly the following dialogue ONCE, in order, with no extra words or repeated words:\n\"चैट में हाय बोलकर गायब हो जाते हो? इस बार यापर पर वीडियो कॉल करो। थोड़ी देर मज़ेदार बातें करते हैं। क्या कहते हो?\"\nFluent casual native Hindi, connected everyday conversation. Keep speech fluid, lively, connected and clearly intelligible, with only brief normal breaths. No artificial gaps, hesitant pauses or theatrical slow delivery. Pronounce the brand Yappr as Yapper (yap-er), clearly. Finish all words comfortably by 9.5 seconds and end on a short silent smile. Lip movements must track the spoken words precisely. Clean female voice, faint room ambience only. No music, subtitles, captions, visible words, logos, transitions or cuts. No slow motion, frozen poses, jerky movement or distorted anatomy."
+    }
+  }
+]
